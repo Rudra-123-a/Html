@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Attributes</title>
+</head>
+<body>
+    <form action="">
+        <!-- id is unique that cannot be used in entire document -->
+        <!-- for is used to connect the 2 tags  -->
+        <label for="adhar">Adhar Number</label>
+        <input type="text" id="adhar" name="adhar" required>
+        <br>
+        <label for="pancard">Pancard Number</label>
+        <input type="text" id="pancard" name="pancard" required>
+        <br>
+        <label for="mobilenumber">Mobile Number</label>
+        <input type="tel" maxlength="10" id="mobilenumber" name="mobile" required> <br>
+        <!-- maxlength is used to specify the length of mobile number -->
+        <input type="submit"  value="Confirm" >
+        <input type="reset"  value="Clear">
+
+    </form>
+</body>
+</html>
